@@ -62,3 +62,32 @@ Tracking near-term live verification, repository backlog, and cross-repo depende
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — Architecture, execution flow, file inventory, and symlink/sync design.
 - [docs/CONFIGURATION.md](docs/CONFIGURATION.md) — Full `term3tabs.json` schema, CLI flags, and preset guide.
 - [docs/TEST_PLAN.md](docs/TEST_PLAN.md) — Automated unit tests and manual Windows+WSL2 verification checklist.
+
+---
+
+## Pointers to Log Files, Transcripts & State
+
+### Antigravity (`agy`) CLI Logs & Transcripts (WSL2)
+- **Active CLI log (symlink):** `~/.gemini/antigravity-cli/cli.log` → `~/.gemini/antigravity-cli/log/cli-<timestamp>.log`
+- **All CLI logs:** `~/.gemini/antigravity-cli/log/`
+- **CLI crash reports:** `~/.gemini/antigravity-cli/crashes/`
+- **Prompt / input history:** `~/.gemini/antigravity-cli/history.jsonl`
+- **Conversation transcripts:** `~/.gemini/antigravity-cli/brain/<conversation-id>/.system_generated/logs/transcript.jsonl` (and `transcript_full.jsonl`)
+- **Originating session transcript (where `term3tabs` was split out):** `~/.gemini/antigravity-cli/brain/404399eb-aee8-4c52-94f5-dddf3fd406d8/.system_generated/logs/transcript.jsonl`
+
+### Windows Terminal State & `settings.json` Backups
+- **Active `settings.json` (symlink):** `/mnt/c/Users/feker/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json` → `/mnt/c/Users/feker/src/clouds-labs-nogit/windows/terminal/settings.json`
+- **Windows Terminal runtime state:** `/mnt/c/Users/feker/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/state.json`
+- **Settings backups (`--install-profile` / stale `.bak` & `.backup`):** `/mnt/c/Users/feker/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json.*.bak` (tracked in `fekerr/fekerr-dev#204`)
+
+### Shell Histories & Synced PS7 Scripts
+- **WSL2 Bash history:** `~/.bash_history`
+- **PowerShell 7 (`PSReadLine`) history:** `/mnt/c/Users/feker/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadLine/ConsoleHost_history.txt`
+- **Synced PS7 launcher directory:** `/mnt/c/Users/feker/bin/term3tabs/` (`C:\Users\feker\bin\term3tabs\`)
+- **Legacy PS7 `agy` script path (currently missing, triggers fallback):** `C:\Gaomakers\PS7\agy.ps1` (`fekerr/fekerr-dev#154`)
+
+### GitHub Logs, CI & Scratchpad Threads
+- **GitHub Actions runs (`term3tabs`):** `https://github.com/aomaker-org/term3tabs/actions` (pending `aomaker-org/term3tabs#1`)
+- **Issue tracker (`term3tabs`):** `https://github.com/aomaker-org/term3tabs/issues` (`#1`–`#7`)
+- **Issue tracker (`fekerr/fekerr-dev`):** `https://github.com/fekerr/fekerr-dev/issues` (`#153`, `#154`, `#203`, `#204`)
+- **Originating repo scratchpads (`aomaker-org-2026`):** `#23`, `#24`, `#77`, and closed Draft PR `#78`

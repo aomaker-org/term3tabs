@@ -1,0 +1,26 @@
+{
+  "profile_name": "aomaker-org-2026 (3 Tabs: 2x WSL2 + PS7)",
+  "profile_guid": "{3a7b9c10-2026-4d8e-9a4b-37ab00000001}",
+  "insert_index": 2,
+  "window": "0",
+  "wsl_distro": "Ubuntu-26.04",
+  "wsl_profile_guid": "{541734e8-10d9-52a6-b820-75ccf4bb2026}",
+  "ps7_profile_guid": "{c0f3a46d-3b7c-4a2a-bc9e-0158dfb6920f}",
+  "tab1": {
+    "title": "aomaker-org-2026",
+    "dir": "/home/fekerr/src/aomaker-org-2026",
+    "cmd": ""
+  },
+  "tab2": {
+    "title": "bash-WSL2-Terminal",
+    "dir": "/home/fekerr/src/aomaker-org-2026/bash-WSL2-Terminal",
+    "cmd": "agy && exec /bin/bash -li"
+  },
+  "tab3": {
+    "title": "PS7-Win11-Terminal",
+    "dir": "C:\\Gaomakers\\aomaker-org-2026\\PS7-Win11-Terminal",
+    "cmd": "agy",
+    "sync_src": "\\\\wsl$\\Ubuntu-26.04\\home\\fekerr\\src\\aomaker-org-2026\\PS7-Win11-Terminal",
+    "sync_dest": "C:\\Gaomakers\\aomaker-org-2026\\PS7-Win11-Terminal"
+  }
+}
